@@ -1,0 +1,589 @@
+body{
+    margin: 0px;
+    font-family: arial;
+}
+#navbar1{
+    background-color:#0f1111;
+    display: flex;
+    justify-content: space-around;
+    height: 60px;
+    align-items: center;
+    color: white;
+}
+#logo{
+    height: 50px;
+    width: 128px;
+    background-image: url(https://www.pngmart.com/files/Amazon-Logo-Download-PNG-Image.png);
+    background-size: cover;
+}
+#logo:hover{
+    border: 2px solid white;
+}
+#cont1{
+    width: 80px;
+}
+#address{
+    color: #cccccc;
+    height: 14;
+    width: 53;
+    font-size: 12px;
+    position: relative;
+    left: 20px;
+}
+#icon1{
+    width: 52.64;
+    height: 16;
+}
+#cont2{
+    display: flex;
+    display: center;
+}
+#cont2:hover{
+    border: 3px solid rgb(232, 188, 124);
+    border-radius: 6px;
+}
+#button1{
+    background-color: #E6E6E6;
+    align-self: center;
+    border: 0px solid #0f1111;
+    height: 40px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    color: #3d403d;
+}
+#button2{
+    background-color: white;
+    align-self: center;
+    width: 700px;
+    text-align: left;
+    border: 0px solid #0f1111;
+    height: 40px;
+    color: rgb(119, 121, 114);
+    font-size: medium;
+}
+#button3{
+    background-color: rgb(232, 188, 124);
+    color: black;
+    border: 0px solid #0f1111;
+    height: 40px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+#navbar2{
+    background-color: rgb(31, 45, 71);
+    height: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+#cont1:hover{
+    border: 2px solid white;
+}
+#cont3:hover{
+    border: 2px solid white;
+}
+#cont3{
+    width: 60px;
+    display: flex;
+    justify-content: space-around;
+}
+#sortdown1{
+    position: relative;
+    bottom: 3px;
+    font-size: 12px;
+    color: rgb(119, 121, 114);
+}
+#usflag{
+    height: 13px;
+    width: 15px;
+    position: relative;
+    top: 1px;
+}
+#cont4:hover{
+    border: 2px solid white;
+    font-size: small;
+}
+#cont5:hover{
+    border: 2px solid white;
+}
+#cont6:hover{
+    border: 2px solid white;
+}
+#cont7:hover{
+    border: 2px solid white;
+}
+#cont8:hover{
+    border: 2px solid white;
+}
+#cont9:hover{
+    border: 2px solid white;
+}
+#cont10:hover{
+    border: 2px solid white;
+}
+#cont11:hover{
+    border: 2px solid white;
+}
+#cont12:hover{
+    border: 2px solid white;
+}
+#cont13:hover{
+    border: 2px solid white;
+}
+
+#cont7{
+    margin: 10px;
+}
+#cont8{
+    margin: 10px;
+}
+#cont9{
+    margin: 10px;
+}
+#cont10{
+    margin: 10px;
+}
+#cont11{
+    margin: 10px;
+}
+#cont12{
+    color: rgb(165, 177, 186);
+    margin: 10px;
+}
+#cont13{
+    margin: 10px;
+}
+#container{
+    height: 500px;
+    width: 1500px;
+    position: relative;
+}
+#base{
+    height: 500px;
+    width: 1510px;
+    background-image: url(https://m.media-amazon.com/images/I/61Yx5-N155L._SX3000_.jpg);
+    background-size: cover;
+}
+#container1{
+    position: absolute;
+    top: 250px;
+    left:10px;
+    display: flex;
+    height: 400px;
+    width: 1490px;
+    justify-content: space-around;
+}
+#overlay1{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    color: black;
+} 
+#child1{
+    position: relative;
+    top: 25px;
+    left: 18px;
+    font-size: 20px;
+}
+#child2{
+    height: 300px;
+    width: 320px;
+    position: absolute;
+    inset: 60px 25px 50px 25px;
+    background-image: url(https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2026/Gaming_26/Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg);
+    background-size: cover;
+}
+#child3{
+    position: relative;
+    inset: 356px 350px 25px 25px;
+    font-size: small;
+    color: rgb(16, 52, 143);
+}
+#overlay2{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    color: black;
+} 
+#child4{
+    position: relative;
+    top:25px;
+    left: 25px;
+    font-size: 20px;
+}
+#child5{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    position: relative;
+    top: 32px;
+    bottom: 100px;
+}
+#grandchild1{
+    height: 150px;
+    width: 150px;
+    background-color: white;
+}
+#doublegrandchild1{
+    height: 125px;
+    width: 140px;
+    object-fit: cover;
+}
+#doublegrandchild2{
+    font-size: smaller;
+}
+#grandchild2{
+    height: 150px;
+    width: 150px;
+    background-color: white;
+}
+#doublegrandchild3{
+    height: 125px;
+    width: 140px;
+    object-fit: cover;
+}
+#doublegrandchild4{
+    font-size: smaller;
+}
+#grandchild3{
+    height: 150px;
+    width: 150px;
+    background-color: white;
+}
+#doublegrandchild5{
+    height: 125px;
+    width: 140px;
+    object-fit: cover;
+}
+#doublegrandchild6{
+    font-size: smaller;
+}
+#grandchild4{
+    height: 150px;
+    width: 150px;
+    background-color: white;
+}
+#doublegrandchild7{
+    height: 125px;
+    width: 140px;
+    object-fit: cover;
+}
+#doublegrandchild8{
+    font-size: smaller;
+}
+#child6{
+    position: relative;
+    top: 57px;
+    left: 25px;
+    font-size: smaller;
+    color: rgb(16, 52, 143);
+}
+#overlay3{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    color: black;
+} 
+#child7{
+    width: 300px;
+    position: relative;
+    top:25px;
+    left: 25px;
+    font-size: 20px;
+    text-align: left;
+}
+#grandchild5{
+    width: 300px;
+    height: 140px;
+    position: relative;
+    inset: 35px 25px 50px 25px;
+    background-color: white;
+    background-image: url(https://m.media-amazon.com/images/I/313wAT6Iy2L._SY160_.jpg);
+    background-size:cover ;
+}
+#grandchild6{
+    position: relative;
+    top:40px;
+    left: 25px;
+    font-size: small;
+}
+#grandchild7{
+    width: 90px;
+    height: 70px;
+    position: relative;
+    top: 50px;
+    left: 25px;
+    background-color: white;
+    background-image: url(https://m.media-amazon.com/images/I/21W7-lndINL._SY75_.jpg);
+    background-size: cover;
+}
+#grandchild8{
+    width: 90px;
+    position: relative;
+    top:50px;
+    left: 25px;
+    font-size: small;
+}
+#grandchild9{
+    background-color: white;
+    width: 90px;
+    height: 70px;
+    position: relative;
+    left:130px;
+    bottom: 35px;
+    background-image: url(https://m.media-amazon.com/images/I/21B-NkA9p-L._SY75_.jpg);
+    background-size: cover;
+}
+#grandchild10{
+    width: 90px;
+    position: relative;
+    left: 130px;
+    bottom: 35px;
+    font-size: small;
+    text-align: left;
+}
+#grandchild11{
+    background-color: white;
+    width: 90px;
+    height: 70px;
+    position: relative;
+    bottom: 121px;
+    left:235px;
+    background-image: url(https://m.media-amazon.com/images/I/217GQ1a2QzL._SY75_.jpg);
+    background-size:cover;
+}
+#grandchild12{
+    width: 90px;
+    position: relative;
+    left: 235px;
+    bottom: 120px;
+    font-size: small;
+    text-align: left;
+}
+#child9{
+    position: relative;
+    bottom: 78px;
+    left: 25px;
+    font-size: smaller;
+    color: rgb(16, 52, 143);
+}
+#overlay4{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    color: black;
+} 
+#child10{
+    width: 300px;
+    position: relative;
+    top:25px;
+    left: 25px;
+    font-size: 20px;
+    text-align: left;
+}
+#img1{
+    height: 100px;
+    width: 150px;
+    position: relative;
+    top: 40px;
+    left: 25px;
+}
+#grandchild14{
+    font-size: smaller;
+    position: relative;
+    top: 40px;
+    left:25px;
+}
+#img2{
+    height: 100px;
+    width: 150px;
+    position: relative;
+    bottom: 80px;
+    left: 185px;
+}
+#grandchild16{
+    font-size: smaller;
+    position: relative;
+    bottom: 80px;
+    left: 185px;
+}
+#img3{
+    height: 100px;
+    width: 150px;
+    position: relative;
+    bottom: 60px;
+    left: 25px;
+}
+#grandchild18{
+    font-size: smaller;
+    position: relative;
+    bottom: 60px;
+    left: 25px;
+}
+#img4{
+    height: 100px;
+    width: 150px;
+    position: relative;
+    bottom:180px;
+    left: 185px;
+}
+#grandchild20{
+    font-size: smaller;
+    position: relative;
+    bottom: 180px;
+    left: 185px;
+}
+#child12{
+    position: relative;
+    bottom: 125px;
+    left: 25px;
+    font-size: smaller;
+    color: rgb(16, 52, 143);
+}
+#main1{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+}
+#main2{
+    height: 186px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
+#signin1{
+    font-size: 23px;
+}
+#signin2{
+    background-color: #FFD814;
+    width: 250px;
+    height: 35px;
+    border: 0px;
+    border-radius: 20px;
+    position: relative;
+    top: 10px;
+}
+#signin3{
+    position: relative;
+    top: 20px;
+    font-size: 13px;
+}
+#main3{
+    height: 30px;
+}
+#main4{
+    background-color: #37475A;
+    height: 49px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: small;
+}
+#foot1{
+    background-color: #232F3E;
+    color: #DDDDDD;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#footchild1{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+#footchild2{
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+#footchild3{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+#footchild4{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+#foot2{
+    border-top: 1px solid gray;
+    height: 100px;
+    background-color: #232F3E;
+}
+#img5{
+    height: 40px;
+    width: 100px;
+}
+#img6{
+    height: 13px;
+}
+#foot2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+#footchild5{
+    margin-right: 80px;
+}
+#footchild5{
+    border: 2px solid #232F3E ;
+    border-radius: 5px;
+    padding: 9px;
+}
+#footchild6{
+    border: 2px solid #DDDDDD;
+    border-radius: 5px;
+    margin:10px;
+    padding:9px;
+}
+#footchild7{
+    border: 2px solid #DDDDDD;
+    border-radius: 5px;
+    padding:9px;
+    margin: 10px;
+}
+#footchild8{
+    border: 2px solid #DDDDDD;
+    border-radius: 5px;
+    padding:9px;
+    margin: 10px;
+}
+#foot3{
+    height: 50px;
+    background-color: #131A22;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: smaller;
+}
+#footchild9{
+    margin-right: 15px;
+    margin-top: 10px;
+}
+#footchild10{
+    margin-right: 15px;
+    margin-top: 10px;
+}
+#footchild11{
+    margin-right: 15px;
+    margin-top: 10px;
+}
+#footchild12{
+    margin-right: 15px;
+    margin-top: 10px;
+}
