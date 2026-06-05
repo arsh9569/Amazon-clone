@@ -14,7 +14,7 @@ A static frontend clone of Amazon's homepage built using HTML5 and CSS3.
 - CSS3
 - 
 ## Preview
-![Amazon Clone Screenshot](screenshot.png)
+![Amazon Clone Screenshot](Screenshot.png)
 
 ## Author
 Arsh
